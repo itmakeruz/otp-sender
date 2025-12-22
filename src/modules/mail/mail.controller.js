@@ -65,10 +65,6 @@ export const mailController = {
       html: html,
     });
 
-    return {
-      success: true,
-      message: "success",
-      data: null,
-    };
+    res.json({ success: true, message: "success", data: null });
   },
 };
