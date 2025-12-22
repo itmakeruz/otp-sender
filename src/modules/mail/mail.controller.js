@@ -42,7 +42,6 @@ export const mailController = {
   },
 
   async sendOtp(req, res) {
-    console.log("medn keldim");
     const { userEmail, otpCode, ttlMinutes } = req?.body;
 
     if (!userEmail) {
