@@ -7,6 +7,6 @@ export const mailConfig = {
     pass: process.env.MAIL_PASS,
   },
   tls: {
-    rejectUnauthorized: false,
+    rejectUnauthorized: true,
   },
 };

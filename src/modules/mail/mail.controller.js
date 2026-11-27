@@ -30,7 +30,7 @@ export const mailController = {
     const { error, value } = schema.validate(req.body);
     if (error) return res.status(400).json({ error: error.message });
 
-    const html = otpTemplate(value.email, value.otp, value.ttl);
+    const html = otpEmailTemplate(value.email, value.otp, value.ttl);
 
     const info = await mailService.send({
       to: value.email,
